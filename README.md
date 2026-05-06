@@ -4,12 +4,12 @@ Nessa atividade, vamos dar os primeiros passos com JavaScript, praticando com a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Hugo Faria Santos
+- Matricula: 928883
 
 ## Print do console do navegador
 
-<<  COLOQUE A IMAGEM AQUI >>
+![Resultado do Console](./printtela.png)
 
 
 
